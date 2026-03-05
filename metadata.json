@@ -1,0 +1,8 @@
+{
+  "name": "Zakat Guide & AI Assistant",
+  "description": "A comprehensive educational platform for learning about Zakat in Islam, featuring a calculator and AI-powered voice, image, and video tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
